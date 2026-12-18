@@ -1,0 +1,21 @@
+# Ühe lumehelbe haru juhendid.
+# Programm joonistab selle haru kuus korda ja pöörab iga kord 60 kraadi.
+# Käsk,arv
+otse,35
+parem,45
+otse,20
+tagasi,20
+vasak,90
+otse,20
+tagasi,20
+parem,45
+otse,30
+parem,45
+otse,20
+tagasi,20
+vasak,90
+otse,20
+tagasi,20
+parem,45
+otse,35
+tagasi,100
